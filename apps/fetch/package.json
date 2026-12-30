@@ -13,7 +13,7 @@
 		"@mimorisuzuko/yuuka": "catalog:",
 		"react": "catalog:",
 		"react-dom": "catalog:",
-		"react-error-boundary": "6.1.2",
+		"react-error-boundary": "6.1.7",
 		"swr": "2.4.2"
 	},
 	"devDependencies": {
