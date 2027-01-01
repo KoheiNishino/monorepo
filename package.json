@@ -15,7 +15,7 @@
 		"@eslint-react/eslint-plugin": "5.30.10",
 		"@eslint/compat": "2.1.1",
 		"@eslint/js": "10.0.1",
-		"@next/eslint-plugin-next": "16.2.9",
+		"@next/eslint-plugin-next": "16.5.3",
 		"@tailwindcss/postcss": "4.3.5",
 		"@types/node": "catalog:",
 		"eslint": "10.5.0",
